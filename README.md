@@ -9,7 +9,6 @@ Este projeto é uma API REST para gerenciamento de tarefas, desenvolvida como pa
 - **Maven**
 - **MySQL (via Docker)**
 - **Validação com Jakarta Validation**
-- **Testes unitários**
 
 ## Como rodar o projeto
 
